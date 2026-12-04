@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.tmp/
+release-assets/
+playwright-report/
+test-results/
+*.log
+*.codelens.json
+!fixtures/**/*.codelens.json
+.env*

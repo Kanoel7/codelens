@@ -1,0 +1,54 @@
+/* Code Lens MCP view and offline viewer only (not loaded by the main web app).
+   Built for a host side panel (~600 px and narrower): one slim header, the board gets the rest. Secondary things
+   appear on demand (search widget, notices, the "not saved" chip after the first edit). Code size is never reduced. */
+.mcp-view{min-height:0;height:100vh}
+.mcp-view button:focus-visible,.mcp-view [tabindex]:focus-visible{outline:2px solid #8fb8ff;outline-offset:1px}
+
+/* Header: brand mark, title (ellipsis), then icon actions; a text label only where there is room. */
+.mcp-header{flex:0 0 36px;height:36px;display:flex;align-items:center;gap:2px;min-width:0;padding:0 4px 0 10px;border-bottom:1px solid #1f2a38;background:#0d141e}
+.mcp-brand{flex:none;margin-right:6px;color:#a08cff;font-size:14px;line-height:1}
+.mcp-title{flex:1 1 auto;min-width:0;margin:0 6px 0 0;font-size:13px;font-weight:600;letter-spacing:0;color:#e6edf6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mcp-icon-button{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:30px;min-width:30px;padding:0 7px;border:1px solid transparent;border-radius:6px;background:transparent;color:#b6c3d3;font-size:12px;cursor:pointer;box-shadow:none}
+.mcp-icon-button:hover{background:#ffffff12;color:#fff}
+.mcp-icon-button[aria-pressed=true]{background:#ffffff17;color:#fff;border-color:#ffffff1a}
+.mcp-icon-button.small{height:24px;min-width:24px;padding:0 4px}
+.mcp-icon-button.with-text{padding:0 9px 0 8px}
+.mcp-dirty{flex:none;display:inline-flex;align-items:center;gap:5px;height:22px;margin-right:4px;padding:0 8px;border-radius:11px;background:#e5c07b17;color:#e5c07b;font-size:11.5px;white-space:nowrap;cursor:help}
+.mcp-dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+@media(max-width:519px){.mcp-icon-button.with-text .mcp-button-text{display:none}.mcp-icon-button.with-text{padding:0 7px}}
+@media(max-width:439px){.mcp-dirty-text{display:none}.mcp-dirty{padding:0 7px}}
+
+/* Stage: the board, with overlays that never move it. */
+.mcp-stage{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.mcp-find{position:absolute;z-index:40;top:44px;right:8px;width:min(340px,calc(100% - 16px));display:flex;align-items:center;gap:6px;padding:3px 3px 3px 10px;border:1px solid #2c3b50;border-radius:8px;background:#141f2d;color:#8a97a8;box-shadow:0 8px 24px #0009}
+.mcp-find:focus-within{border-color:#5d7fb3}
+.mcp-find input{flex:1 1 auto;min-width:0;height:26px;border:0;background:transparent;color:#e6edf6;font-size:13px;outline:none}
+.mcp-find-result{flex:none;font-size:11.5px;white-space:nowrap}
+.mcp-find input::-webkit-search-cancel-button{display:none}
+.mcp-notice{position:absolute;z-index:40;left:8px;bottom:48px;max-width:min(520px,calc(100% - 16px));display:flex;align-items:center;gap:6px;padding:5px 4px 5px 10px;border:1px solid #2c3b50;border-radius:8px;background:#141f2d;color:#d4deea;font-size:12px;line-height:1.35;box-shadow:0 8px 24px #0009}
+.mcp-notice.error{border-color:#7a3b3b;background:#2a1719}
+.mcp-link-button{flex:none;padding:2px 4px;border:0;background:none;color:#8fb8ff;font-size:12px;text-decoration:underline;white-space:nowrap;cursor:pointer}
+
+/* Board controls, compact for a panel: one row on top (changes, frame, create, undo/redo), zoom and fit bottom right. */
+.mcp-view .cm-shell .cm-toolbar{top:6px;left:8px;right:8px;gap:4px;flex-wrap:nowrap}
+.mcp-view .cm-shell .cm-toolbar button,.mcp-view .cm-shell .cm-toolbar .cm-drop-button,.mcp-view .cm-shell .cm-toolbar .cm-changes{height:28px;font-size:12px}
+.mcp-view .cm-shell .cm-toolbar .tool-group.icons button{height:28px;padding:0 6px}
+.mcp-view .cm-shell .cm-toolbar .cm-changes{gap:7px;padding:0 9px}
+.mcp-view .cm-shell .cm-toolbar .cm-drop-button{max-width:200px;padding:0 7px}
+.mcp-view .cm-shell .cm-toolbar .cm-drop-button>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mcp-view .cm-shell .cm-toolbar .zoom-control{position:fixed;z-index:21;right:8px;bottom:8px;width:104px;height:30px;justify-content:space-between}
+.mcp-view .cm-shell .cm-toolbar .zoom-control button{height:28px;padding:0 6px}
+.mcp-view .cm-shell .cm-toolbar .zoom-control span{font-size:12px}
+.mcp-view .cm-shell .cm-toolbar>.tool-group.icons:last-child{position:fixed;z-index:21;right:118px;bottom:8px}
+@media(max-width:559px){
+  .mcp-view .cm-shell .cm-toolbar .cm-changes>span:not(.cm-switch),.mcp-view .cm-shell .cm-toolbar .cm-drop:not(:has(.cm-frame-current)) .cm-drop-button>span{display:none}
+  .mcp-view .cm-shell .cm-toolbar .cm-drop-button{max-width:150px}
+}
+@media(max-width:439px){.mcp-view .cm-shell .cm-toolbar .cm-drop-button{max-width:110px}}
+.mcp-view .cm-shell .context-strip{bottom:10px;max-width:calc(100% - 260px)}
+
+.mcp-picker{max-width:640px;margin:48px auto;padding:28px;border:1px dashed #3a4d66;border-radius:12px;line-height:1.5}
+.mcp-picker.dragging{border-color:#7fd7c4;background:#0f1b26}
+.mcp-picker h1{font-size:20px;margin:0 0 10px}
+.mcp-picker input[type=file]{margin:14px 0}
+.mcp-picker [role=alert]{color:#ff9d9d;margin-top:10px}

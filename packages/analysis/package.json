@@ -1,0 +1,12 @@
+{
+  "name": "@code-lens/analysis",
+  "version": "0.7.2",
+  "private": true,
+  "type": "module",
+  "description": "Packages the agent's compact analysis into a validated Code Lens board (hashes, references, sides).",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "default": "./dist/index.js" } },
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "dependencies": { "@code-lens/report-schema": "0.1.0", "zod": "^4.1.0" }
+}

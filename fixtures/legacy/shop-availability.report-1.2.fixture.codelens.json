@@ -1,0 +1,1104 @@
+{
+  "format": "code-lens-report",
+  "formatVersion": "1.2.0",
+  "reportId": "shop-availability-fixture",
+  "createdAt": "2026-11-03T00:00:00Z",
+  "producer": {
+    "name": "code-lens-fixture-builder",
+    "version": "0.1.0",
+    "generatorKind": "fixture",
+    "toolVersions": {
+      "git": "git version 2.55.0.windows.3"
+    }
+  },
+  "analysisStrategy": "forensic",
+  "repository": {
+    "name": "synthetic-shop",
+    "relativeRootLabel": "synthetic-shop"
+  },
+  "snapshot": {
+    "scope": "commit-range",
+    "baseCommit": "fc210a04ce2aa4f09e8d6581c9350a67b5178fdb",
+    "targetCommit": "266440fbff2ef7a0eb800cbe9a9f8c0afc7da52b",
+    "consistencyStatus": "current",
+    "branch": "fixture",
+    "includedPaths": [
+      "Source/UI/ShopWidget.cpp",
+      "Source/Shop/ShopSubsystem.cpp",
+      "Source/UI/TooltipWidget.cpp",
+      "Source/Shop/ShopSubsystem.h"
+    ]
+  },
+  "shared": {
+    "task": {
+      "status": "not_provided"
+    },
+    "agentContext": {
+      "handoffStatus": "unavailable",
+      "agentEvents": [],
+      "decisions": [],
+      "reviewFindings": []
+    },
+    "files": [
+      {
+        "fileId": "file-0",
+        "relativePath": "Source/UI/ShopWidget.cpp",
+        "displayName": "ShopWidget.cpp",
+        "language": "cpp",
+        "kind": "implementation",
+        "oldPresent": true,
+        "newPresent": true,
+        "oldHash": "2196ef39fa660fccc009ab75ce2613f6e5a92269806f122c9266cf3a5b6b6241",
+        "newHash": "da9d737b0432026e979c05ea8e8270e68142fb098737fa0789580f96b5b6392e",
+        "classNames": [
+          "UShopWidget"
+        ],
+        "declarationFileIds": []
+      },
+      {
+        "fileId": "file-1",
+        "relativePath": "Source/Shop/ShopSubsystem.cpp",
+        "displayName": "ShopSubsystem.cpp",
+        "language": "cpp",
+        "kind": "implementation",
+        "oldPresent": true,
+        "newPresent": true,
+        "oldHash": "4348a28f69b05df4f2e70e288285c8466ec84d65080e69127d8b26842cebbc8e",
+        "newHash": "5d26763480c6db562e0ad3524aa218fc9bfd87bf4de040521e03e284a12e3d1e",
+        "classNames": [
+          "UShopSubsystem"
+        ],
+        "declarationFileIds": []
+      },
+      {
+        "fileId": "file-2",
+        "relativePath": "Source/UI/TooltipWidget.cpp",
+        "displayName": "TooltipWidget.cpp",
+        "language": "cpp",
+        "kind": "implementation",
+        "oldPresent": true,
+        "newPresent": true,
+        "oldHash": "3e4d18f6e455ebf7bb304ff5e753f4abeb86224970ad79e466c11b1d3da298bb",
+        "newHash": "3e4d18f6e455ebf7bb304ff5e753f4abeb86224970ad79e466c11b1d3da298bb",
+        "classNames": [
+          "UTooltipWidget"
+        ],
+        "declarationFileIds": []
+      },
+      {
+        "fileId": "file-3",
+        "relativePath": "Source/Shop/ShopSubsystem.h",
+        "displayName": "ShopSubsystem.h",
+        "language": "cpp",
+        "kind": "implementation",
+        "oldPresent": true,
+        "newPresent": true,
+        "oldHash": "d7db6df8bdb3a9955906316e7c536e5c19966669a9c4d0e42d5e900f2a6963f1",
+        "newHash": "61d7390527caf4014e366548d3693b7c202fb6842f43db9f12e547ddb2bda86d",
+        "classNames": [
+          "UShopSubsystem"
+        ],
+        "declarationFileIds": []
+      }
+    ],
+    "methods": [
+      {
+        "id": "handle",
+        "qualifiedName": "UShopWidget::HandleShopOpened()",
+        "signature": "void UShopWidget::HandleShopOpened()",
+        "implementationFileId": "file-0",
+        "declarationFileIds": [],
+        "matchStatus": "exact",
+        "oldVersionId": "handle-before",
+        "newVersionId": "handle-after",
+        "limitations": []
+      },
+      {
+        "id": "update",
+        "qualifiedName": "UShopWidget::UpdateButtonState()",
+        "signature": "void UShopWidget::UpdateButtonState()",
+        "implementationFileId": "file-0",
+        "declarationFileIds": [],
+        "matchStatus": "exact",
+        "oldVersionId": "update-before",
+        "newVersionId": "update-after",
+        "limitations": []
+      },
+      {
+        "id": "market",
+        "qualifiedName": "UShopSubsystem::HasMarket()",
+        "signature": "bool UShopSubsystem::HasMarket() const",
+        "implementationFileId": "file-1",
+        "declarationFileIds": [],
+        "matchStatus": "exact",
+        "oldVersionId": "market-before",
+        "newVersionId": "market-after",
+        "limitations": []
+      },
+      {
+        "id": "open",
+        "qualifiedName": "UShopSubsystem::IsMarketOpen()",
+        "signature": "bool UShopSubsystem::IsMarketOpen() const",
+        "implementationFileId": "file-1",
+        "declarationFileIds": [],
+        "matchStatus": "exact",
+        "oldVersionId": "open-before",
+        "newVersionId": "open-after",
+        "limitations": []
+      },
+      {
+        "id": "tooltip",
+        "qualifiedName": "UTooltipWidget::SetTooltipText()",
+        "signature": "void UTooltipWidget::SetTooltipText(const FString& InText)",
+        "implementationFileId": "file-2",
+        "declarationFileIds": [],
+        "matchStatus": "exact",
+        "oldVersionId": "tooltip-before",
+        "newVersionId": "tooltip-after",
+        "limitations": []
+      },
+      {
+        "id": "shop-class",
+        "qualifiedName": "UShopSubsystem",
+        "signature": "class UShopSubsystem : public UGameInstanceSubsystem",
+        "implementationFileId": "file-3",
+        "declarationFileIds": [],
+        "matchStatus": "exact",
+        "oldVersionId": "shop-class-before",
+        "newVersionId": "shop-class-after",
+        "limitations": []
+      }
+    ],
+    "methodVersions": [
+      {
+        "id": "handle-before",
+        "methodId": "handle",
+        "side": "before",
+        "sourceBlobId": "blob-handle-before",
+        "originalPath": "Source/UI/ShopWidget.cpp",
+        "range": {
+          "startLine": 4,
+          "endLine": 7
+        },
+        "contentHash": "9a5df005c3c6ccb91fa9e8beed37265ee5af409fb027faa5a1feef2926fb4f59",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "handle-after",
+        "methodId": "handle",
+        "side": "after",
+        "sourceBlobId": "blob-handle-after",
+        "originalPath": "Source/UI/ShopWidget.cpp",
+        "range": {
+          "startLine": 5,
+          "endLine": 8
+        },
+        "contentHash": "9a5df005c3c6ccb91fa9e8beed37265ee5af409fb027faa5a1feef2926fb4f59",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "update-before",
+        "methodId": "update",
+        "side": "before",
+        "sourceBlobId": "blob-update-before",
+        "originalPath": "Source/UI/ShopWidget.cpp",
+        "range": {
+          "startLine": 9,
+          "endLine": 13
+        },
+        "contentHash": "c8a3b86ac50ff22a1496536698f27838dfef407a7aa1d541bde1802fadd96c3f",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "update-after",
+        "methodId": "update",
+        "side": "after",
+        "sourceBlobId": "blob-update-after",
+        "originalPath": "Source/UI/ShopWidget.cpp",
+        "range": {
+          "startLine": 10,
+          "endLine": 23
+        },
+        "contentHash": "c0f0074885dd1616f5935a0d14221be783f0f62b716187f6b0a935a4f9a11e0c",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "market-before",
+        "methodId": "market",
+        "side": "before",
+        "sourceBlobId": "blob-market-before",
+        "originalPath": "Source/Shop/ShopSubsystem.cpp",
+        "range": {
+          "startLine": 3,
+          "endLine": 6
+        },
+        "contentHash": "789d387a7c3ee20d9c30a0bde5d9e2c860ae27d83f6c9227ccbfeb7262dd0cda",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "market-after",
+        "methodId": "market",
+        "side": "after",
+        "sourceBlobId": "blob-market-after",
+        "originalPath": "Source/Shop/ShopSubsystem.cpp",
+        "range": {
+          "startLine": 3,
+          "endLine": 6
+        },
+        "contentHash": "adfbb8a11aace47728892e5dd12e9b95778a6dea894a236465fe3b77e24de14d",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "open-before",
+        "methodId": "open",
+        "side": "before",
+        "sourceBlobId": null,
+        "originalPath": "Source/Shop/ShopSubsystem.cpp",
+        "range": null,
+        "contentHash": null,
+        "sourceStatus": "absent"
+      },
+      {
+        "id": "open-after",
+        "methodId": "open",
+        "side": "after",
+        "sourceBlobId": "blob-open-after",
+        "originalPath": "Source/Shop/ShopSubsystem.cpp",
+        "range": {
+          "startLine": 8,
+          "endLine": 11
+        },
+        "contentHash": "13490e154c5dd19294e8b5212753eb2907f715a2cd4235eaceb548be8c9a8075",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "tooltip-before",
+        "methodId": "tooltip",
+        "side": "before",
+        "sourceBlobId": "blob-tooltip-before",
+        "originalPath": "Source/UI/TooltipWidget.cpp",
+        "range": {
+          "startLine": 3,
+          "endLine": 6
+        },
+        "contentHash": "81f5ea3da65ca7d978593e140895e5236fc07bf765b828d79b3e89a2164b8351",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "tooltip-after",
+        "methodId": "tooltip",
+        "side": "after",
+        "sourceBlobId": "blob-tooltip-after",
+        "originalPath": "Source/UI/TooltipWidget.cpp",
+        "range": {
+          "startLine": 3,
+          "endLine": 6
+        },
+        "contentHash": "81f5ea3da65ca7d978593e140895e5236fc07bf765b828d79b3e89a2164b8351",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "shop-class-before",
+        "methodId": "shop-class",
+        "side": "before",
+        "sourceBlobId": "blob-shop-class-before",
+        "originalPath": "Source/Shop/ShopSubsystem.h",
+        "range": {
+          "startLine": 8,
+          "endLine": 20
+        },
+        "contentHash": "5a9295270d2eab99dce8bf4189948ba9827e96b06121fb6b8a755fd61c9c4d3e",
+        "sourceStatus": "captured"
+      },
+      {
+        "id": "shop-class-after",
+        "methodId": "shop-class",
+        "side": "after",
+        "sourceBlobId": "blob-shop-class-after",
+        "originalPath": "Source/Shop/ShopSubsystem.h",
+        "range": {
+          "startLine": 8,
+          "endLine": 21
+        },
+        "contentHash": "bfec40feb4f5c4933aa58043320833380c9a880d77b4025235e0447eda89cc74",
+        "sourceStatus": "captured"
+      }
+    ],
+    "sourceBlobs": [
+      {
+        "id": "blob-handle-before",
+        "side": "before",
+        "fileId": "file-0",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "9a5df005c3c6ccb91fa9e8beed37265ee5af409fb027faa5a1feef2926fb4f59",
+        "sourceText": "void UShopWidget::HandleShopOpened()\n{\n    UpdateButtonState();\n}"
+      },
+      {
+        "id": "blob-handle-after",
+        "side": "after",
+        "fileId": "file-0",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "9a5df005c3c6ccb91fa9e8beed37265ee5af409fb027faa5a1feef2926fb4f59",
+        "sourceText": "void UShopWidget::HandleShopOpened()\n{\n    UpdateButtonState();\n}"
+      },
+      {
+        "id": "blob-update-before",
+        "side": "before",
+        "fileId": "file-0",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "c8a3b86ac50ff22a1496536698f27838dfef407a7aa1d541bde1802fadd96c3f",
+        "sourceText": "void UShopWidget::UpdateButtonState()\n{\n    ShopButton->SetIsEnabled(true);\n    TooltipWidget->SetTooltipText(TEXT(\"Shop available\"));\n}"
+      },
+      {
+        "id": "blob-update-after",
+        "side": "after",
+        "fileId": "file-0",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "c0f0074885dd1616f5935a0d14221be783f0f62b716187f6b0a935a4f9a11e0c",
+        "sourceText": "void UShopWidget::UpdateButtonState()\n{\n    const bool bHasMarket = ShopSubsystem->HasMarket();\n    if (bHasMarket)\n    {\n        ShopButton->SetIsEnabled(true);\n        TooltipWidget->SetTooltipText(TEXT(\"Shop available\"));\n    }\n    else\n    {\n        ShopButton->SetIsEnabled(false);\n        TooltipWidget->SetTooltipText(TEXT(\"Build a Market first\"));\n    }\n}"
+      },
+      {
+        "id": "blob-market-before",
+        "side": "before",
+        "fileId": "file-1",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "789d387a7c3ee20d9c30a0bde5d9e2c860ae27d83f6c9227ccbfeb7262dd0cda",
+        "sourceText": "bool UShopSubsystem::HasMarket() const\n{\n    return true;\n}"
+      },
+      {
+        "id": "blob-market-after",
+        "side": "after",
+        "fileId": "file-1",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "adfbb8a11aace47728892e5dd12e9b95778a6dea894a236465fe3b77e24de14d",
+        "sourceText": "bool UShopSubsystem::HasMarket() const\n{\n    return Market != nullptr && IsMarketOpen();\n}"
+      },
+      {
+        "id": "blob-open-after",
+        "side": "after",
+        "fileId": "file-1",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "13490e154c5dd19294e8b5212753eb2907f715a2cd4235eaceb548be8c9a8075",
+        "sourceText": "bool UShopSubsystem::IsMarketOpen() const\n{\n    return Market->bIsOpen;\n}"
+      },
+      {
+        "id": "blob-tooltip-before",
+        "side": "before",
+        "fileId": "file-2",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "81f5ea3da65ca7d978593e140895e5236fc07bf765b828d79b3e89a2164b8351",
+        "sourceText": "void UTooltipWidget::SetTooltipText(const FString& InText)\n{\n    TooltipText->SetText(FText::FromString(InText));\n}"
+      },
+      {
+        "id": "blob-tooltip-after",
+        "side": "after",
+        "fileId": "file-2",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "81f5ea3da65ca7d978593e140895e5236fc07bf765b828d79b3e89a2164b8351",
+        "sourceText": "void UTooltipWidget::SetTooltipText(const FString& InText)\n{\n    TooltipText->SetText(FText::FromString(InText));\n}"
+      },
+      {
+        "id": "blob-shop-class-before",
+        "side": "before",
+        "fileId": "file-3",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "5a9295270d2eab99dce8bf4189948ba9827e96b06121fb6b8a755fd61c9c4d3e",
+        "sourceText": "UCLASS()\nclass UShopSubsystem : public UGameInstanceSubsystem\n{\n    GENERATED_BODY()\n\npublic:\n    // True when the player has built a Market.\n    bool HasMarket() const;\n\nprivate:\n    UPROPERTY()\n    TObjectPtr<AMarket> Market;\n};"
+      },
+      {
+        "id": "blob-shop-class-after",
+        "side": "after",
+        "fileId": "file-3",
+        "encoding": "utf-8",
+        "lineEnding": "lf",
+        "contentHash": "bfec40feb4f5c4933aa58043320833380c9a880d77b4025235e0447eda89cc74",
+        "sourceText": "UCLASS()\nclass UShopSubsystem : public UGameInstanceSubsystem\n{\n    GENERATED_BODY()\n\npublic:\n    // True when the player has built a Market and it is open.\n    bool HasMarket() const;\n    bool IsMarketOpen() const;\n\nprivate:\n    UPROPERTY()\n    TObjectPtr<AMarket> Market;\n};"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "id": "target-handle-before",
+        "fileId": "file-0",
+        "side": "before",
+        "startLine": 4,
+        "endLine": 4,
+        "contentHash": "29c3f2a89039756a3b02f945e1949f9e1033c5556b9c9e0c23c6d20f28edc010",
+        "symbolId": "handle"
+      },
+      {
+        "id": "target-handle-after",
+        "fileId": "file-0",
+        "side": "after",
+        "startLine": 5,
+        "endLine": 5,
+        "contentHash": "29c3f2a89039756a3b02f945e1949f9e1033c5556b9c9e0c23c6d20f28edc010",
+        "symbolId": "handle"
+      },
+      {
+        "id": "target-update-before",
+        "fileId": "file-0",
+        "side": "before",
+        "startLine": 9,
+        "endLine": 9,
+        "contentHash": "2c97b2cad945426d826577e51e2e67791496cc6e414186b7bed37883917e32a5",
+        "symbolId": "update"
+      },
+      {
+        "id": "target-update-after",
+        "fileId": "file-0",
+        "side": "after",
+        "startLine": 10,
+        "endLine": 10,
+        "contentHash": "2c97b2cad945426d826577e51e2e67791496cc6e414186b7bed37883917e32a5",
+        "symbolId": "update"
+      },
+      {
+        "id": "target-market-before",
+        "fileId": "file-1",
+        "side": "before",
+        "startLine": 3,
+        "endLine": 3,
+        "contentHash": "693a88241735a0cf1c745b5b2e13e2054827c31f4373793579184c2a1dcc3599",
+        "symbolId": "market"
+      },
+      {
+        "id": "target-market-after",
+        "fileId": "file-1",
+        "side": "after",
+        "startLine": 3,
+        "endLine": 3,
+        "contentHash": "693a88241735a0cf1c745b5b2e13e2054827c31f4373793579184c2a1dcc3599",
+        "symbolId": "market"
+      },
+      {
+        "id": "target-open-after",
+        "fileId": "file-1",
+        "side": "after",
+        "startLine": 8,
+        "endLine": 8,
+        "contentHash": "de0605a6ff9f5830bf4e3cc50dacfd15183f6d1f9c17ff03ccb384ec27c34871",
+        "symbolId": "open"
+      },
+      {
+        "id": "target-tooltip-before",
+        "fileId": "file-2",
+        "side": "before",
+        "startLine": 3,
+        "endLine": 3,
+        "contentHash": "30246ecd785559186364be2c9cef8b1bdf28fe78fa17a34946f675846df753f3",
+        "symbolId": "tooltip"
+      },
+      {
+        "id": "target-tooltip-after",
+        "fileId": "file-2",
+        "side": "after",
+        "startLine": 3,
+        "endLine": 3,
+        "contentHash": "30246ecd785559186364be2c9cef8b1bdf28fe78fa17a34946f675846df753f3",
+        "symbolId": "tooltip"
+      },
+      {
+        "id": "target-shop-class-before",
+        "fileId": "file-3",
+        "side": "before",
+        "startLine": 8,
+        "endLine": 8,
+        "contentHash": "12aaa24dae1915cda89b25a4b959bcb339800e2f3aa1c6631b193d35d9812973",
+        "symbolId": "shop-class"
+      },
+      {
+        "id": "target-shop-class-after",
+        "fileId": "file-3",
+        "side": "after",
+        "startLine": 8,
+        "endLine": 8,
+        "contentHash": "12aaa24dae1915cda89b25a4b959bcb339800e2f3aa1c6631b193d35d9812973",
+        "symbolId": "shop-class"
+      },
+      {
+        "id": "call-update-before",
+        "fileId": "file-0",
+        "side": "before",
+        "startLine": 6,
+        "endLine": 6,
+        "contentHash": "3a6b0585ce4403b59bb11247406d00833b7764a5da1af1a51f13396f82de6de7",
+        "symbolId": "handle",
+        "excerpt": "UpdateButtonState();"
+      },
+      {
+        "id": "call-update-after",
+        "fileId": "file-0",
+        "side": "after",
+        "startLine": 7,
+        "endLine": 7,
+        "contentHash": "3a6b0585ce4403b59bb11247406d00833b7764a5da1af1a51f13396f82de6de7",
+        "symbolId": "handle",
+        "excerpt": "UpdateButtonState();"
+      },
+      {
+        "id": "call-market-after",
+        "fileId": "file-0",
+        "side": "after",
+        "startLine": 12,
+        "endLine": 12,
+        "contentHash": "aec95f6d1c078399bef9254a3c7b636567bc0530412684b3988ab9f7b43c574e",
+        "symbolId": "update",
+        "excerpt": "const bool bHasMarket = ShopSubsystem->HasMarket();"
+      },
+      {
+        "id": "branch-market-after",
+        "fileId": "file-0",
+        "side": "after",
+        "startLine": 13,
+        "endLine": 13,
+        "contentHash": "7361bf5f2b67b88a5dcef5754788775d3f6e69f8aad67ef2dd83b2e6a25bb2e9",
+        "symbolId": "update",
+        "excerpt": "if (bHasMarket)"
+      },
+      {
+        "id": "call-open-after",
+        "fileId": "file-1",
+        "side": "after",
+        "startLine": 5,
+        "endLine": 5,
+        "contentHash": "20377c8b6ec8cf3b74137582e6744ba0b969a179d8343f26ab90173f20153af9",
+        "symbolId": "market",
+        "excerpt": "return Market != nullptr && IsMarketOpen();"
+      },
+      {
+        "id": "call-tooltip-before",
+        "fileId": "file-0",
+        "side": "before",
+        "startLine": 12,
+        "endLine": 12,
+        "contentHash": "608868abbb4794036d3bb8db9701788917344c68149d57fce007e3c677f7eb7b",
+        "symbolId": "update",
+        "excerpt": "TooltipWidget->SetTooltipText(TEXT(\"Shop available\"));"
+      },
+      {
+        "id": "call-tooltip-market-after",
+        "fileId": "file-0",
+        "side": "after",
+        "startLine": 16,
+        "endLine": 16,
+        "contentHash": "d67bbcd82709f5d9abb27317f0dea933075a3a83057ccbae672b7cff17347194",
+        "symbolId": "update",
+        "excerpt": "TooltipWidget->SetTooltipText(TEXT(\"Shop available\"));"
+      },
+      {
+        "id": "call-tooltip-no-market-after",
+        "fileId": "file-0",
+        "side": "after",
+        "startLine": 21,
+        "endLine": 21,
+        "contentHash": "80e25e048d31c2bafc3bffb36b773a3b61b3506e9b9df3d7daacd4947b78b99d",
+        "symbolId": "update",
+        "excerpt": "TooltipWidget->SetTooltipText(TEXT(\"Build a Market first\"));"
+      },
+      {
+        "id": "cm-ref-market-class-after",
+        "fileId": "file-1",
+        "side": "after",
+        "startLine": 5,
+        "endLine": 5,
+        "contentHash": "20377c8b6ec8cf3b74137582e6744ba0b969a179d8343f26ab90173f20153af9",
+        "symbolId": "market",
+        "excerpt": "return Market != nullptr && IsMarketOpen();"
+      }
+    ],
+    "claims": [],
+    "checks": [],
+    "coverage": {
+      "scannedFiles": 4,
+      "analyzedFiles": 4,
+      "omittedFiles": 0,
+      "unresolvedEdges": 0,
+      "unparsedMethods": 0,
+      "knownMissingContext": [
+        "Runtime order is not observed; this is a static possible path.",
+        "No agent handoff was supplied."
+      ]
+    }
+  },
+  "views": {
+    "sequenceDiagram": {
+      "schemaVersion": "1.1.0",
+      "flows": [
+        {
+          "id": "shop-availability",
+          "title": "Shop availability",
+          "summary": "The widget checks whether a Market exists before enabling the shop button and choosing tooltip text.",
+          "entrypoint": "UShopWidget::HandleShopOpened()",
+          "entryMethodId": "handle",
+          "entryParticipantId": "p-widget",
+          "conditions": [
+            "HasMarket",
+            "NoMarket"
+          ],
+          "completeness": "partial",
+          "rootMessageIds": [
+            "m-update-before",
+            "m-update-after"
+          ],
+          "participantIds": [
+            "p-widget",
+            "p-market",
+            "p-tooltip"
+          ],
+          "messageIds": [
+            "m-update-before",
+            "m-tooltip-before",
+            "m-update-after",
+            "m-market-after",
+            "m-open-after",
+            "m-tooltip-market-after",
+            "m-tooltip-no-market-after"
+          ],
+          "limitations": [
+            "Static source path, not a runtime trace."
+          ]
+        }
+      ],
+      "participants": [
+        {
+          "id": "p-widget",
+          "fileId": "file-0",
+          "kind": "file",
+          "displayLabel": "ShopWidget.cpp",
+          "classNames": [
+            "UShopWidget"
+          ],
+          "beforePresent": true,
+          "afterPresent": true,
+          "orderHint": 0
+        },
+        {
+          "id": "p-market",
+          "fileId": "file-1",
+          "kind": "file",
+          "displayLabel": "ShopSubsystem.cpp",
+          "classNames": [
+            "UShopSubsystem"
+          ],
+          "beforePresent": true,
+          "afterPresent": true,
+          "orderHint": 1
+        },
+        {
+          "id": "p-tooltip",
+          "fileId": "file-2",
+          "kind": "file",
+          "displayLabel": "TooltipWidget.cpp",
+          "classNames": [
+            "UTooltipWidget"
+          ],
+          "beforePresent": true,
+          "afterPresent": true,
+          "orderHint": 2
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-update-before",
+          "semanticStepId": "step-update",
+          "side": "before",
+          "ordinal": 0,
+          "fromParticipantId": "p-widget",
+          "toParticipantId": "p-widget",
+          "kind": "self_call",
+          "methodId": "update",
+          "callerCallsiteRef": "call-update-before",
+          "changeKind": "unchanged",
+          "calleeMethodChange": "modified",
+          "flowId": "shop-availability",
+          "methodVersionId": "update-before",
+          "targetSourceRef": "target-update-before",
+          "displayLabel": "UpdateButtonState()",
+          "epistemicStatus": "source_resolved",
+          "resolveStatus": "resolved",
+          "correspondenceId": null,
+          "fragmentIds": [],
+          "claimIds": []
+        },
+        {
+          "id": "m-tooltip-before",
+          "semanticStepId": "step-tooltip-market",
+          "side": "before",
+          "ordinal": 1,
+          "fromParticipantId": "p-widget",
+          "toParticipantId": "p-tooltip",
+          "kind": "sync_call",
+          "methodId": "tooltip",
+          "callerCallsiteRef": "call-tooltip-before",
+          "changeKind": "modified",
+          "calleeMethodChange": "unchanged",
+          "flowId": "shop-availability",
+          "methodVersionId": "tooltip-before",
+          "targetSourceRef": "target-tooltip-before",
+          "displayLabel": "SetTooltipText()",
+          "epistemicStatus": "source_resolved",
+          "resolveStatus": "resolved",
+          "correspondenceId": null,
+          "fragmentIds": [],
+          "claimIds": []
+        },
+        {
+          "id": "m-update-after",
+          "semanticStepId": "step-update",
+          "side": "after",
+          "ordinal": 0,
+          "fromParticipantId": "p-widget",
+          "toParticipantId": "p-widget",
+          "kind": "self_call",
+          "methodId": "update",
+          "callerCallsiteRef": "call-update-after",
+          "changeKind": "unchanged",
+          "calleeMethodChange": "modified",
+          "flowId": "shop-availability",
+          "methodVersionId": "update-after",
+          "targetSourceRef": "target-update-after",
+          "displayLabel": "UpdateButtonState()",
+          "epistemicStatus": "source_resolved",
+          "resolveStatus": "resolved",
+          "correspondenceId": null,
+          "fragmentIds": [],
+          "claimIds": []
+        },
+        {
+          "id": "m-market-after",
+          "semanticStepId": "step-market",
+          "side": "after",
+          "ordinal": 1,
+          "fromParticipantId": "p-widget",
+          "toParticipantId": "p-market",
+          "kind": "sync_call",
+          "methodId": "market",
+          "callerCallsiteRef": "call-market-after",
+          "changeKind": "added",
+          "calleeMethodChange": "modified",
+          "flowId": "shop-availability",
+          "methodVersionId": "market-after",
+          "targetSourceRef": "target-market-after",
+          "displayLabel": "HasMarket()",
+          "epistemicStatus": "source_resolved",
+          "resolveStatus": "resolved",
+          "correspondenceId": null,
+          "fragmentIds": [],
+          "claimIds": []
+        },
+        {
+          "id": "m-open-after",
+          "semanticStepId": "step-open",
+          "side": "after",
+          "ordinal": 2,
+          "fromParticipantId": "p-market",
+          "toParticipantId": "p-market",
+          "kind": "self_call",
+          "methodId": "open",
+          "callerCallsiteRef": "call-open-after",
+          "changeKind": "added",
+          "calleeMethodChange": "added",
+          "flowId": "shop-availability",
+          "methodVersionId": "open-after",
+          "targetSourceRef": "target-open-after",
+          "displayLabel": "IsMarketOpen()",
+          "epistemicStatus": "source_resolved",
+          "resolveStatus": "resolved",
+          "correspondenceId": null,
+          "fragmentIds": [],
+          "claimIds": []
+        },
+        {
+          "id": "m-tooltip-market-after",
+          "semanticStepId": "step-tooltip-market",
+          "side": "after",
+          "ordinal": 3,
+          "fromParticipantId": "p-widget",
+          "toParticipantId": "p-tooltip",
+          "kind": "sync_call",
+          "methodId": "tooltip",
+          "callerCallsiteRef": "call-tooltip-market-after",
+          "changeKind": "modified",
+          "fragmentIds": [
+            "alt-market"
+          ],
+          "calleeMethodChange": "unchanged",
+          "flowId": "shop-availability",
+          "methodVersionId": "tooltip-after",
+          "targetSourceRef": "target-tooltip-after",
+          "displayLabel": "SetTooltipText()",
+          "epistemicStatus": "source_resolved",
+          "resolveStatus": "resolved",
+          "correspondenceId": null,
+          "claimIds": []
+        },
+        {
+          "id": "m-tooltip-no-market-after",
+          "semanticStepId": "step-tooltip-no-market",
+          "side": "after",
+          "ordinal": 4,
+          "fromParticipantId": "p-widget",
+          "toParticipantId": "p-tooltip",
+          "kind": "sync_call",
+          "methodId": "tooltip",
+          "callerCallsiteRef": "call-tooltip-no-market-after",
+          "changeKind": "added",
+          "fragmentIds": [
+            "else-market"
+          ],
+          "calleeMethodChange": "unchanged",
+          "flowId": "shop-availability",
+          "methodVersionId": "tooltip-after",
+          "targetSourceRef": "target-tooltip-after",
+          "displayLabel": "SetTooltipText()",
+          "epistemicStatus": "source_resolved",
+          "resolveStatus": "resolved",
+          "correspondenceId": null,
+          "claimIds": []
+        }
+      ],
+      "fragments": [
+        {
+          "id": "alt-market",
+          "flowId": "shop-availability",
+          "side": "after",
+          "kind": "alt",
+          "startMessageId": "m-tooltip-market-after",
+          "endMessageId": "m-tooltip-market-after",
+          "conditionLabel": "HasMarket",
+          "evidenceRefs": [
+            "branch-market-after"
+          ],
+          "epistemicStatus": "static_possible"
+        },
+        {
+          "id": "else-market",
+          "flowId": "shop-availability",
+          "side": "after",
+          "kind": "else",
+          "startMessageId": "m-tooltip-no-market-after",
+          "endMessageId": "m-tooltip-no-market-after",
+          "conditionLabel": "NoMarket",
+          "evidenceRefs": [
+            "branch-market-after"
+          ],
+          "epistemicStatus": "static_possible"
+        }
+      ],
+      "uiHints": {
+        "initialFlowId": "shop-availability",
+        "initialSide": "after"
+      }
+    },
+    "codeMap": {
+      "schemaVersion": "1.0.0",
+      "boards": [
+        {
+          "id": "shop-board",
+          "title": "Shop availability",
+          "summary": "Full method bodies of the shop availability flow with the subsystem declaration as context.",
+          "flowId": "shop-availability",
+          "entryCardId": "c-handle",
+          "cardIds": [
+            "c-handle",
+            "c-update",
+            "c-market",
+            "c-open",
+            "c-tooltip",
+            "c-shop-class"
+          ],
+          "edgeIds": [
+            "e-update-before",
+            "e-tooltip-before",
+            "e-update-after",
+            "e-market-after",
+            "e-open-after",
+            "e-tooltip-market-after",
+            "e-tooltip-no-market-after",
+            "e-market-class-after"
+          ],
+          "noteIds": [
+            "n-branch",
+            "n-class"
+          ],
+          "limitations": [
+            "Static source path, not a runtime trace."
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "c-handle",
+          "boardId": "shop-board",
+          "symbolId": "handle",
+          "symbolKind": "method",
+          "role": "flow",
+          "className": "UShopWidget",
+          "methodChange": "unchanged"
+        },
+        {
+          "id": "c-update",
+          "boardId": "shop-board",
+          "symbolId": "update",
+          "symbolKind": "method",
+          "role": "flow",
+          "className": "UShopWidget",
+          "methodChange": "modified"
+        },
+        {
+          "id": "c-market",
+          "boardId": "shop-board",
+          "symbolId": "market",
+          "symbolKind": "method",
+          "role": "flow",
+          "className": "UShopSubsystem",
+          "methodChange": "modified"
+        },
+        {
+          "id": "c-open",
+          "boardId": "shop-board",
+          "symbolId": "open",
+          "symbolKind": "method",
+          "role": "flow",
+          "className": "UShopSubsystem",
+          "methodChange": "added"
+        },
+        {
+          "id": "c-tooltip",
+          "boardId": "shop-board",
+          "symbolId": "tooltip",
+          "symbolKind": "method",
+          "role": "flow",
+          "className": "UTooltipWidget",
+          "methodChange": "unchanged"
+        },
+        {
+          "id": "c-shop-class",
+          "boardId": "shop-board",
+          "symbolId": "shop-class",
+          "symbolKind": "type",
+          "role": "context",
+          "className": "UShopSubsystem",
+          "methodChange": "modified",
+          "roleReason": "Declares the Market member read by HasMarket() and the new IsMarketOpen() declaration."
+        }
+      ],
+      "edges": [
+        {
+          "id": "e-update-before",
+          "boardId": "shop-board",
+          "side": "before",
+          "fromCardId": "c-handle",
+          "toCardId": "c-update",
+          "callsiteRef": "call-update-before",
+          "kind": "call",
+          "changeKind": "unchanged",
+          "epistemicStatus": "source_resolved"
+        },
+        {
+          "id": "e-tooltip-before",
+          "boardId": "shop-board",
+          "side": "before",
+          "fromCardId": "c-update",
+          "toCardId": "c-tooltip",
+          "callsiteRef": "call-tooltip-before",
+          "kind": "call",
+          "changeKind": "modified",
+          "epistemicStatus": "source_resolved"
+        },
+        {
+          "id": "e-update-after",
+          "boardId": "shop-board",
+          "side": "after",
+          "fromCardId": "c-handle",
+          "toCardId": "c-update",
+          "callsiteRef": "call-update-after",
+          "kind": "call",
+          "changeKind": "unchanged",
+          "epistemicStatus": "source_resolved"
+        },
+        {
+          "id": "e-market-after",
+          "boardId": "shop-board",
+          "side": "after",
+          "fromCardId": "c-update",
+          "toCardId": "c-market",
+          "callsiteRef": "call-market-after",
+          "kind": "call",
+          "changeKind": "added",
+          "epistemicStatus": "source_resolved"
+        },
+        {
+          "id": "e-open-after",
+          "boardId": "shop-board",
+          "side": "after",
+          "fromCardId": "c-market",
+          "toCardId": "c-open",
+          "callsiteRef": "call-open-after",
+          "kind": "call",
+          "changeKind": "added",
+          "epistemicStatus": "source_resolved"
+        },
+        {
+          "id": "e-tooltip-market-after",
+          "boardId": "shop-board",
+          "side": "after",
+          "fromCardId": "c-update",
+          "toCardId": "c-tooltip",
+          "callsiteRef": "call-tooltip-market-after",
+          "kind": "call",
+          "changeKind": "modified",
+          "epistemicStatus": "source_resolved"
+        },
+        {
+          "id": "e-tooltip-no-market-after",
+          "boardId": "shop-board",
+          "side": "after",
+          "fromCardId": "c-update",
+          "toCardId": "c-tooltip",
+          "callsiteRef": "call-tooltip-no-market-after",
+          "kind": "call",
+          "changeKind": "added",
+          "epistemicStatus": "source_resolved"
+        },
+        {
+          "id": "e-market-class-after",
+          "boardId": "shop-board",
+          "side": "after",
+          "fromCardId": "c-market",
+          "toCardId": "c-shop-class",
+          "callsiteRef": "cm-ref-market-class-after",
+          "kind": "reference",
+          "changeKind": "added",
+          "epistemicStatus": "source_resolved"
+        }
+      ],
+      "notes": [
+        {
+          "id": "n-branch",
+          "boardId": "shop-board",
+          "cardId": "c-update",
+          "anchorRef": "branch-market-after",
+          "text": "Button state and tooltip now depend on the Market check"
+        },
+        {
+          "id": "n-class",
+          "boardId": "shop-board",
+          "cardId": "c-shop-class",
+          "anchorRef": null,
+          "text": "Market is the member HasMarket() reads"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@code-lens/web",
+  "version": "0.7.2",
+  "private": true,
+  "type": "module",
+  "description": "The Code Map view: one self-contained HTML file for the MCP App panel, the local browser page and the offline viewer.",
+  "scripts": { "build": "tsc -p tsconfig.json && vite build -c vite.mcp.config.ts" },
+  "dependencies": {
+    "@code-lens/report-schema": "0.1.0",
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": { "@types/react": "^19.2.0", "@types/react-dom": "^19.2.0", "vite": "^7.1.0" }
+}

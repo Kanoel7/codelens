@@ -1,0 +1,37 @@
+{
+  "name": "code-lens-extension",
+  "version": "0.7.2",
+  "private": true,
+  "license": "MIT",
+  "author": "Kanoel7",
+  "repository": { "type": "git", "url": "https://github.com/Kanoel7/codelens.git" },
+  "description": "Code Lens: a Code Map board of your Git changes (whole methods, call arrows, Before/After) for Codex and Claude.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "workspaces": [
+    "packages/report-schema",
+    "packages/analysis",
+    "apps/web",
+    "apps/mcp"
+  ],
+  "scripts": {
+    "build": "npm run build -w @code-lens/report-schema && npm run build -w @code-lens/analysis && npm run build -w @code-lens/web && npm run build -w @code-lens/mcp",
+    "test": "node scripts/run-tests.mjs",
+    "test:e2e": "playwright test",
+    "package": "node scripts/package.mjs",
+    "smoke": "node scripts/smoke-packages.mjs",
+    "release": "npm run build && npm test && node scripts/package.mjs --out release-assets && node scripts/smoke-packages.mjs release-assets",
+    "fixtures": "node scripts/build-fixture.mjs && node scripts/build-mcp-demo.mjs && node scripts/build-json-schema.mjs"
+  },
+  "devDependencies": {
+    "@anthropic-ai/mcpb": "^2.1.2",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^22.18.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.3",
+    "typescript": "^5.9.3",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^4.0.0"
+  }
+}
