@@ -82,28 +82,3 @@ the package smoke test on the unpacked packages. Browser tests: `npm run test:e2
 
 Code Lens is released under the [MIT License](LICENSE). The packages bundle third-party components under their own
 licences, listed with their texts in `THIRD_PARTY_NOTICES.txt` inside each package.
-
----
-
-## Коротко по-русски
-
-**Code Lens** показывает изменения, сделанные агентом, как карту настоящего кода: каждый изменённый метод — карточка с
-полным телом, стрелки от точных строк вызовов, отдельный фрейм на каждый поток и переключатель **Show changes**
-(Before/After). Доска сохраняется локально и открывается снова после перезапуска.
-
-- **Codex Desktop:** скачайте [CodeLens-Codex-0.7.2-Direct.zip](https://github.com/Kanoel7/codelens/releases/download/v0.7.2/CodeLens-Codex-0.7.2-Direct.zip),
-  затем Plugins → Add → New plugin, ZIP не распаковывать. Нужен Node.js 20+. [Установка](docs/install-codex.md)
-- **Claude Desktop** (обычный чат и вкладка Code): скачайте [CodeLens.mcpb](https://github.com/Kanoel7/codelens/releases/download/v0.7.2/CodeLens.mcpb),
-  затем Settings → Desktop app → Extensions → Manage → Advanced settings → Extension Developer → Install Extension…
-  (старую запись Code Lens сначала удалить). [Установка](docs/install-claude.md)
-- Все файлы и будущие версии: [Releases](https://github.com/Kanoel7/codelens/releases/latest).
-- Проверка: в проекте с незакоммиченными изменениями напишите `Сделай доску Code Lens моих изменений`.
-- «Покажи мою последнюю доску» в новом чате в той же папке проекта открывает доску этого проекта; в чате без папки
-  агент спросит проект или назовёт, чья доска открыта.
-- Расширенная доска — только по просьбе; сохранённые доски и офлайн-просмотр: [гайд](docs/boards-guide.md).
-- Модель получает только название и числа; код и заметки идут только в панель. Это не доказывает, что сам хост или
-  агент не обрабатывают ваш код. Интерфейс доски на английском, писать агенту можно на любом языке.
-- Статус 0.7.2: проверена локально автотестами (симулированный хост, не живое окно приложения). Вживую владелец
-  проверил 0.7.1 в Codex Desktop и во вкладке Code Claude Desktop; 0.7.2 вживую ещё не проверялась. Терминальный Claude Code — отдельный клиент, он не поддерживается.
-- Поддержать проект: [Patreon](https://patreon.com/Kanoel7?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink).
-  Предложения и PR из форков: [CONTRIBUTING.md](CONTRIBUTING.md). Лицензия: MIT.
